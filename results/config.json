@@ -1,0 +1,18 @@
+{
+  "train_steps": 15000,
+  "n_seeds": 4,
+  "probe_trials": 32,
+  "walk_steps_undirected": 400,
+  "walk_steps_cka": 300,
+  "walk_steps_noproj": 100,
+  "mu_rel_undirected": 0.001,
+  "mu_rel_steered": 1e-07,
+  "eta_steered": 0.03,
+  "restore_steps": 12,
+  "loss_ceiling": 0.01,
+  "relin_every": 50,
+  "max_relin": 10,
+  "cg_iters": 60,
+  "ckpt_every": 50,
+  "walk_seed": 0
+}

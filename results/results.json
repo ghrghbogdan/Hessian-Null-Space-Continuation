@@ -1,0 +1,88 @@
+{
+  "P": 4611,
+  "seed_accuracy": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+  ],
+  "seed_mse": [
+    4.90871462047539e-05,
+    5.519887225485551e-05,
+    4.827206908878754e-05,
+    5.1100270377698734e-05
+  ],
+  "seed_cka_to_anchor": [
+    0.9870672451423292,
+    0.9872100869728996,
+    0.973089431798578
+  ],
+  "seed_rel_dist": [
+    1.4398813184999368,
+    1.3990431731090887,
+    1.495033818194305
+  ],
+  "lambda_max": 24.568049148747907,
+  "participation_ratio": 16.82561510810629,
+  "null_dim": {
+    "1e-07": 2771,
+    "1e-05": 3957,
+    "0.001": 4504
+  },
+  "endpoints": {
+    "anchor": {
+      "bit_accuracy": 1.0,
+      "task_mse": 4.90871462047539e-05,
+      "sign_match_heldout": 1.0,
+      "cka_to_anchor": 1.0,
+      "rel_dist": 0.0,
+      "n_stable_fixed_points": 8,
+      "n_fixed_points_all": 8
+    },
+    "undirected": {
+      "bit_accuracy": 0.9999934895833333,
+      "task_mse": 0.010049051755915854,
+      "sign_match_heldout": 0.9999739583333334,
+      "cka_to_anchor": 0.9730296697005246,
+      "rel_dist": 1.3284362229109659,
+      "n_stable_fixed_points": 7,
+      "n_fixed_points_all": 7
+    },
+    "cka": {
+      "bit_accuracy": 0.99994140625,
+      "task_mse": 0.009015582568598997,
+      "sign_match_heldout": 0.9999609375,
+      "cka_to_anchor": 0.13449553289499824,
+      "rel_dist": 0.6039599938069393,
+      "n_stable_fixed_points": 7,
+      "n_fixed_points_all": 7
+    }
+  },
+  "ood_pulse_magnitude": {
+    "0.5": {
+      "anchor": 0.7662890625,
+      "undirected": 0.7794010416666667,
+      "cka": 0.870703125
+    },
+    "0.75": {
+      "anchor": 1.0,
+      "undirected": 0.978828125,
+      "cka": 0.9593229166666667
+    },
+    "1.0": {
+      "anchor": 1.0,
+      "undirected": 0.9998307291666667,
+      "cka": 0.9999348958333333
+    },
+    "1.5": {
+      "anchor": 1.0,
+      "undirected": 1.0,
+      "cka": 0.9997526041666667
+    },
+    "2.0": {
+      "anchor": 1.0,
+      "undirected": 0.997890625,
+      "cka": 0.9973567708333333
+    }
+  }
+}

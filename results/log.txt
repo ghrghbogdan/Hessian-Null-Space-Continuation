@@ -1,0 +1,50 @@
+Training 4 RNNs (4611 parameters each)
+bit accuracy per seed: [1.0, 1.0, 1.0, 1.0]
+CKA anchor vs other seeds: [0.9870672451423292, 0.9872100869728996, 0.973089431798578]
+Hessian: lambda_max 24.6, participation ratio 16.8 of 4611 (9s)
+HNC walk: undirected
+  [undirected] step    1  mse 2.55e-04  1-CKA 0.000  |dθ|/|θ0| 0.095  eta 1.1  (0.31s/step)
+  [undirected] step   25  mse 9.79e-03  1-CKA 0.016  |dθ|/|θ0| 0.710  eta 0.0956  (0.29s/step)
+  [undirected] step   50  mse 9.94e-03  1-CKA 0.019  |dθ|/|θ0| 0.825  eta 0.0442  (0.30s/step)
+  [undirected] step   75  mse 9.87e-03  1-CKA 0.021  |dθ|/|θ0| 0.899  eta 0.045  (0.30s/step)
+  [undirected] step  100  mse 9.95e-03  1-CKA 0.023  |dθ|/|θ0| 0.956  eta 0.0208  (0.29s/step)
+  [undirected] step  125  mse 9.88e-03  1-CKA 0.024  |dθ|/|θ0| 1.004  eta 0.0212  (0.29s/step)
+  [undirected] step  150  mse 9.94e-03  1-CKA 0.024  |dθ|/|θ0| 1.048  eta 0.0215  (0.29s/step)
+  [undirected] step  175  mse 9.93e-03  1-CKA 0.025  |dθ|/|θ0| 1.087  eta 0.0219  (0.29s/step)
+  [undirected] step  200  mse 9.86e-03  1-CKA 0.025  |dθ|/|θ0| 1.122  eta 0.0223  (0.29s/step)
+  [undirected] step  225  mse 9.96e-03  1-CKA 0.026  |dθ|/|θ0| 1.156  eta 0.0227  (0.29s/step)
+  [undirected] step  250  mse 9.96e-03  1-CKA 0.026  |dθ|/|θ0| 1.187  eta 0.0231  (0.28s/step)
+  [undirected] step  275  mse 9.96e-03  1-CKA 0.026  |dθ|/|θ0| 1.215  eta 0.0235  (0.29s/step)
+  [undirected] step  300  mse 9.96e-03  1-CKA 0.027  |dθ|/|θ0| 1.240  eta 0.0109  (0.29s/step)
+  [undirected] step  325  mse 9.90e-03  1-CKA 0.027  |dθ|/|θ0| 1.264  eta 0.0111  (0.29s/step)
+  [undirected] step  350  mse 9.89e-03  1-CKA 0.027  |dθ|/|θ0| 1.287  eta 0.0112  (0.29s/step)
+  [undirected] step  375  mse 9.94e-03  1-CKA 0.027  |dθ|/|θ0| 1.308  eta 0.0114  (0.29s/step)
+  [undirected] step  400  mse 9.95e-03  1-CKA 0.027  |dθ|/|θ0| 1.328  eta 0.0116  (0.28s/step)
+  done in 181s
+HNC walk: cka
+  [cka] step    1  mse 4.95e-05  1-CKA 0.000  |dθ|/|θ0| 0.003  eta 0.03  (1.74s/step)
+  [cka] step   25  mse 1.86e-04  1-CKA 0.045  |dθ|/|θ0| 0.063  eta 0.03  (1.73s/step)
+  [cka] step   50  mse 4.69e-04  1-CKA 0.173  |dθ|/|θ0| 0.123  eta 0.03  (1.73s/step)
+  [cka] step   75  mse 8.08e-04  1-CKA 0.342  |dθ|/|θ0| 0.180  eta 0.03  (1.75s/step)
+  [cka] step  100  mse 1.15e-03  1-CKA 0.485  |dθ|/|θ0| 0.232  eta 0.03  (1.76s/step)
+  [cka] step  125  mse 1.56e-03  1-CKA 0.586  |dθ|/|θ0| 0.283  eta 0.03  (1.78s/step)
+  [cka] step  150  mse 2.09e-03  1-CKA 0.659  |dθ|/|θ0| 0.331  eta 0.03  (1.79s/step)
+  [cka] step  175  mse 2.64e-03  1-CKA 0.713  |dθ|/|θ0| 0.379  eta 0.03  (1.79s/step)
+  [cka] step  200  mse 3.16e-03  1-CKA 0.758  |dθ|/|θ0| 0.426  eta 0.03  (1.82s/step)
+  [cka] step  225  mse 3.97e-03  1-CKA 0.792  |dθ|/|θ0| 0.472  eta 0.03  (1.82s/step)
+  [cka] step  250  mse 5.17e-03  1-CKA 0.820  |dθ|/|θ0| 0.518  eta 0.03  (1.81s/step)
+  [cka] step  275  mse 6.69e-03  1-CKA 0.844  |dθ|/|θ0| 0.562  eta 0.03  (1.85s/step)
+  [cka] step  300  mse 8.89e-03  1-CKA 0.866  |dθ|/|θ0| 0.604  eta 0.03  (1.83s/step)
+  done in 537s
+HNC walk: cka_noproj
+  [cka_noproj] step    1  mse 5.06e-05  1-CKA 0.000  |dθ|/|θ0| 0.003  eta 0.03  (0.31s/step)
+  [cka_noproj] step   25  mse 1.18e-03  1-CKA 0.045  |dθ|/|θ0| 0.027  eta 0.03  (0.31s/step)
+  [cka_noproj] step   50  mse 1.99e-03  1-CKA 0.094  |dθ|/|θ0| 0.041  eta 0.03  (0.31s/step)
+  [cka_noproj] step   75  mse 2.46e-03  1-CKA 0.149  |dθ|/|θ0| 0.055  eta 0.03  (0.31s/step)
+  [cka_noproj] step  100  mse 2.58e-03  1-CKA 0.208  |dθ|/|θ0| 0.069  eta 0.03  (0.31s/step)
+  done in 31s
+anchor     : {'bit_accuracy': 1.0, 'task_mse': 4.90871462047539e-05, 'sign_match_heldout': 1.0, 'cka_to_anchor': 1.0, 'rel_dist': 0.0, 'n_stable_fixed_points': 8, 'n_fixed_points_all': 8}
+undirected : {'bit_accuracy': 0.9999934895833333, 'task_mse': 0.010049051755915854, 'sign_match_heldout': 0.9999739583333334, 'cka_to_anchor': 0.9730296697005246, 'rel_dist': 1.3284362229109659, 'n_stable_fixed_points': 7, 'n_fixed_points_all': 7}
+cka        : {'bit_accuracy': 0.99994140625, 'task_mse': 0.009015582568598997, 'sign_match_heldout': 0.9999609375, 'cka_to_anchor': 0.13449553289499824, 'rel_dist': 0.6039599938069393, 'n_stable_fixed_points': 7, 'n_fixed_points_all': 7}
+OOD pulse magnitude: {'0.5': {'anchor': 0.7662890625, 'undirected': 0.7794010416666667, 'cka': 0.870703125}, '0.75': {'anchor': 1.0, 'undirected': 0.978828125, 'cka': 0.9593229166666667}, '1.0': {'anchor': 1.0, 'undirected': 0.9998307291666667, 'cka': 0.9999348958333333}, '1.5': {'anchor': 1.0, 'undirected': 1.0, 'cka': 0.9997526041666667}, '2.0': {'anchor': 1.0, 'undirected': 0.997890625, 'cka': 0.9973567708333333}}
+done
