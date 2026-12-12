@@ -32,8 +32,19 @@ Fiecare walk scrie `runs/<mod>/<nume>.pt` și un log în `runs/<mod>/logs/`. Pro
 `tail -f runs/fig2/logs/a0_cka_k0.log`. Dacă oprești scriptul, la repornire walk-urile terminate
 sunt sărite, iar cel întrerupt continuă de la ultimul checkpoint (la fiecare 50 de pași).
 
+Scriptul folosește automat GPU-ul dacă PyTorch îl vede (`--device cpu` sau `--device cuda` îl forțează)
+și afișează la început ce GPU a găsit. Pe GPU poți rula mai multe walk-uri deodată cu `--jobs 3`:
+modelul e mic și încap ușor în memorie.
+
 Cât durează: autorii raportează pe GPU ~15 min pentru un walk neghidat și ~40 min pentru unul CKA.
-Pe laptop, estimativ 1–2 ore pe walk, deci `anchor0` durează o noapte, iar `full` câteva zile.
+Pe un RTX 3080 walk-ul neghidat (float32) ar trebui să fie la fel de rapid, dar walk-urile CKA și DSA
+lucrează în float64, unde plăcile de gaming sunt mult mai lente decât GPU-urile de datacenter, deci
+pot dura mai mult. Pe laptop (CPU), estimativ 1–2 ore pe walk.
+
+**PyTorch cu CUDA.** Pe Windows, `torch` instalat direct din PyPI nu are suport CUDA. Verifică cu
+`uv run python -c "import torch; print(torch.cuda.is_available())"`; dacă afișează `False`, instalează
+varianta CUDA (vezi pytorch.org, de exemplu indexul `cu124`). Scripturile `.sh` merg pe Linux, WSL
+sau Git Bash.
 
 ## 3. Analiza
 
