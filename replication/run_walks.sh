@@ -52,6 +52,9 @@ ARMS="undirected cka"
 [ -n "$ARMS_OPT" ] && ARMS=$ARMS_OPT       # e.g. --arms "flattest undirected" or --arms cka
 mkdir -p "$OUT/logs"
 
+# The undirected walks build the full Hessian in blocks; smaller blocks fit a 10 GB GPU.
+export HNC_DENSE_CHUNK=${HNC_DENSE_CHUNK:-64}
+
 # With several parallel walks, split the CPU cores between them.
 NCPU=$(sysctl -n hw.ncpu 2>/dev/null || nproc)
 export OMP_NUM_THREADS=$(( NCPU / JOBS > 0 ? NCPU / JOBS : 1 ))
@@ -78,7 +81,7 @@ run_one() {
   fi
   echo "start  $name  $(date +%H:%M)"
   # shellcheck disable=SC2086
-  if uv run python "$A/scripts/run_walk.py" "$cfg" --anchor "$anchor" --seed "$seed" \
+  if uv run python replication/run_walk.py "$cfg" --anchor "$anchor" --seed "$seed" \
        --out "$out/$name.pt" $DEVICE $STEPS > "$out/logs/$name.log" 2>&1; then
     echo "done   $name  $(date +%H:%M)  ($(tail -1 "$out/logs/$name.log"))"
   else
