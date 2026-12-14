@@ -1,0 +1,4 @@
+__pycache__/
+results/*.pt
+# gated dataset: do not publish
+data/ron_*.txt
