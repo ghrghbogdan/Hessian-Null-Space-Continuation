@@ -1,2 +1,5 @@
 .python-version
-uv.lock
+uv.lockexternal/
+runs/
+
+external/hnc-authors/data/
